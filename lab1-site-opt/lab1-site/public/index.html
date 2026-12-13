@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Свежая обжарка кофе в Екатеринбурге. Выберите любимый сорт кофе от обжарщиков «Зерно».">
+  <meta name="theme-color" content="#2b2118">
+  <title>Зерно — свежая обжарка кофе</title>
+
+  <link rel="preload" as="image" href="/img/hero-1280.webp" fetchpriority="high">
+  <link rel="stylesheet" href="/css/styles.css">
+  <script src="/js/app.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <a class="logo" href="#" aria-label="Зерно — на главную">Зерно</a>
+    <nav aria-label="Основная навигация">
+      <a href="#menu">Меню</a>
+      <a href="#about">О нас</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#contacts">Контакты</a>
+    </nav>
+  </header>
+
+  <div id="promo-slot" class="promo-slot"></div>
+
+  <section class="hero" aria-labelledby="hero-title">
+    <picture>
+      <source
+        type="image/webp"
+        srcset="
+          /img/hero-640.webp 640w,
+          /img/hero-1280.webp 1280w
+        "
+        sizes="100vw"
+      >
+      <img
+        class="hero-image"
+        src="/img/hero-1280.webp"
+        alt="Кофе и кофейные зёрна"
+        width="1280"
+        height="720"
+        fetchpriority="high"
+        decoding="async"
+      >
+    </picture>
+    <div class="hero-text">
+      <h1 id="hero-title">Кофе, который хочется пить медленно</h1>
+      <p>Обжариваем зерно в Екатеринбурге каждую неделю и привозим свежим к вам домой.</p>
+      <a class="btn" href="#menu">Выбрать кофе</a>
+    </div>
+  </section>
+
+  <main>
+    <section id="menu" aria-labelledby="menu-title">
+      <h2 id="menu-title">Наши сорта</h2>
+      <div class="cards">
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p1-320.webp 320w, /img/p1-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p1-640.webp" alt="Кофейные зёрна Эфиопия Иргачеффе" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Эфиопия Иргачеффе</h3><p>Цветочный аромат, нотки бергамота и персика. Светлая обжарка.</p>
+          <span class="price">690 ₽</span><button class="btn add" type="button" data-product="Эфиопия Иргачеффе">В корзину</button>
+        </article>
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p2-320.webp 320w, /img/p2-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p2-640.webp" alt="Кофейные зёрна Колумбия Супремо" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Колумбия Супремо</h3><p>Мягкий карамельный вкус с горьковатым шоколадным послевкусием.</p>
+          <span class="price">590 ₽</span><button class="btn add" type="button" data-product="Колумбия Супремо">В корзину</button>
+        </article>
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p3-320.webp 320w, /img/p3-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p3-640.webp" alt="Кофейные зёрна Бразилия Сантос" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Бразилия Сантос</h3><p>Ореховая сладость, низкая кислотность, идеален для молочных напитков.</p>
+          <span class="price">540 ₽</span><button class="btn add" type="button" data-product="Бразилия Сантос">В корзину</button>
+        </article>
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p4-320.webp 320w, /img/p4-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p4-640.webp" alt="Кофейные зёрна Кения АА" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Кения АА</h3><p>Яркая ягодная кислотность, сочное послевкусие чёрной смородины.</p>
+          <span class="price">760 ₽</span><button class="btn add" type="button" data-product="Кения АА">В корзину</button>
+        </article>
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p5-320.webp 320w, /img/p5-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p5-640.webp" alt="Кофейные зёрна Гватемала Антигуа" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Гватемала Антигуа</h3><p>Сбалансированный вкус какао и специй, плотное тело.</p>
+          <span class="price">640 ₽</span><button class="btn add" type="button" data-product="Гватемала Антигуа">В корзину</button>
+        </article>
+        <article class="card">
+          <picture>
+            <source type="image/webp" srcset="/img/p6-320.webp 320w, /img/p6-640.webp 640w" sizes="(max-width: 600px) 100vw, 320px">
+            <img src="/img/p6-640.webp" alt="Фирменная эспрессо-смесь Зерно" width="640" height="427" loading="lazy" decoding="async">
+          </picture>
+          <h3>Эспрессо-смесь «Зерно»</h3><p>Наш фирменный купаж из трёх стран, для эспрессо и фильтра.</p>
+          <span class="price">620 ₽</span><button class="btn add" type="button" data-product="Эспрессо-смесь «Зерно»">В корзину</button>
+        </article>
+      </div>
+      <p class="cart-status" id="cart-status" role="status" aria-live="polite">В корзине: 0 товаров</p>
+    </section>
+
+    <section id="about" aria-labelledby="about-title">
+      <h2 id="about-title">О нас</h2>
+      <p>Мы начинали в маленьком гараже с одной жаровни и пары друзей-энтузиастов. Сегодня мы
+      обжариваем несколько сотен килограммов зерна в неделю, но подход остался прежним: покупаем напрямую
+      у небольших ферм, обжариваем малыми партиями и отправляем в течение суток после обжарки.</p>
+    </section>
+
+    <section id="reviews" aria-labelledby="reviews-title">
+      <h2 id="reviews-title">Отзывы</h2>
+      <div class="reviews">
+        <article class="review"><p>«Очень свежая обжарка, приятный аромат и быстрая доставка!»</p><strong>Анна</strong></article>
+        <article class="review"><p>«Понравилась Эфиопия — яркий и интересный вкус.»</p><strong>Михаил</strong></article>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contacts">
+    <p>Екатеринбург, ул. Образцовая, 1 · +7 (343) 000-00-00 · hello@zerno.example</p>
+  </footer>
+</body>
+</html>
